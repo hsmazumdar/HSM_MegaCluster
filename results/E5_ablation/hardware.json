@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-07-23T12:38:08.589762+00:00",
+  "machine_name": "i9Win10",
+  "operating_system": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 5, GenuineIntel",
+  "python": "3.12.4",
+  "mazcluster_exe": "I:\\_June2026\\Clustering23072026\\MegaClusterTest-Ok\\MegaClusterHsm\\MazCluster\\bin\\Release\\MazCluster.exe",
+  "mazcluster_exists": true
+}

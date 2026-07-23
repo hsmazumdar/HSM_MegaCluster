@@ -54,15 +54,15 @@ EXPERIMENTS = [
     {"nodes": 500000, "clusters": 100},
     # Additional experiments can be uncommented for more extensive testing.
     # based on RAM available in test computer up to 32GB or 64Gb
-    {"nodes": 1000000, "clusters": 100},
-    {"nodes": 2000000, "clusters": 100},
-    {"nodes": 5000000, "clusters": 100},
-    {"nodes": 10000000, "clusters": 100},
-    {"nodes": 15000000, "clusters": 100},
-    {"nodes": 20000000, "clusters": 100},
-    {"nodes": 25000000, "clusters": 100},
-    {"nodes": 30000000, "clusters": 100},
-    {"nodes": 35000000, "clusters": 100},
+    # {"nodes": 1000000, "clusters": 100},
+    # {"nodes": 2000000, "clusters": 100},
+    # {"nodes": 5000000, "clusters": 100},
+    # {"nodes": 10000000, "clusters": 100},
+    # {"nodes": 15000000, "clusters": 100},
+    # {"nodes": 20000000, "clusters": 100},
+    # {"nodes": 25000000, "clusters": 100},
+    # {"nodes": 30000000, "clusters": 100},
+    # {"nodes": 35000000, "clusters": 100},
 ]
 
 

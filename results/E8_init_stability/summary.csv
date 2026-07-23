@@ -1,0 +1,3 @@
+Mode,Mean_Energy,Std_Dev,N_runs
+Random,26605235.0,18491.756676962847,10
+Deterministic,26602396.0,14344.681383704554,10

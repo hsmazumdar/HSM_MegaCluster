@@ -1,0 +1,6 @@
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 9.63, AvgRadius: 9.86, MaxRadius: 10.24, ViolationRate: 0.0%
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 9.75, AvgRadius: 9.88, MaxRadius: 10.12, ViolationRate: 0.0%
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 9.67, AvgRadius: 9.89, MaxRadius: 10.27, ViolationRate: 0.0%
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 9.64, AvgRadius: 9.86, MaxRadius: 10.33, ViolationRate: 0.0%
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 9.69, AvgRadius: 9.88, MaxRadius: 10.21, ViolationRate: 0.0%
+Nodes: 1000000, Clusters: 50, DM_Build_s: -1.00, Clustering_s: 8.19, AvgRadius: 9.90, MaxRadius: 10.17, ViolationRate: 0.0%

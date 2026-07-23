@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vs/
+*.suo
+*.user
+bin/
+obj/
+results/_work/
+results/results_n*_c*.csv
+results/results_n*_k*.csv
+*.pdb
+.DS_Store

@@ -1,0 +1,2 @@
+Nodes: 2000, Clusters: 10, DM_Build_s: -1.00, Clustering_s: 0.03, AvgRadius: 14.85, MaxRadius: 15.59, ViolationRate: 0.0%
+Nodes: 2000, Clusters: 10, DM_Build_s: -1.00, Clustering_s: 0.03, AvgRadius: 14.78, MaxRadius: 15.21, ViolationRate: 0.0%

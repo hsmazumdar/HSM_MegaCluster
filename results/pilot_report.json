@@ -1,0 +1,12 @@
+{
+  "generated": "2026-07-23T11:09:30.695367+00:00",
+  "e1_rows": 8,
+  "e1_hsm_pending": 2,
+  "e2_rows": 8,
+  "e3_rows": 18,
+  "e3_mean_recall_range": [
+    0.08883333333333333,
+    0.9866833333333334
+  ],
+  "note": "HSM rows pending wiring to MazCluster.exe; baseline/recall values are measured."
+}
