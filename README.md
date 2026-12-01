@@ -4,6 +4,14 @@
 **Author:** Himanshu S. Mazumdar  
 **Repo:** https://github.com/hsmazumdar/HSM_MegaCluster
 
+> **Update, December 2026 (V30).** The current manuscript describes the C# code as
+> implemented (equal-size farthest-point seeding, then nearest-head refinement with no
+> size check) and is supported by the experiments in
+> [`experiments_V30/`](experiments_V30/README.md) (scaling to 4 × 10^8 points, baselines
+> on identical data, exact balanced k-means, 3D and clustered data). The description
+> below refers to the earlier submission and its HSM-Python candidate-neighbour port.
+
+
 This package is arranged for **reviewer reproduction**: precomputed result CSVs for manuscript Tables 2–8, one-click `.bat` runners, Python experiment scripts, and the C# `MazCluster` source + binary.
 
 ## Quick start (reviewers)

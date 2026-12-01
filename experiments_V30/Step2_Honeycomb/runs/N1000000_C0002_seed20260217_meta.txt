@@ -1,0 +1,24 @@
+N=1000000
+C=2
+seed=20260217
+canvas_w=1777
+canvas_h=1011
+node_size=3
+grid=3x3
+padding=6
+sparse_dm_built=False
+t_dm_s=-1.000
+t_generate_s=0.163
+t_pass2_s=0.851
+t_pass3_s=0.076
+t_clustering_s=0.928
+t_total_incl_diag_s=1.215
+unassigned=0
+sse_to_centroid=147373415716.44611
+sse_to_head=147373700692.01758
+sum_dist_to_head=359539650.31647193
+points_not_assigned_to_nearest_final_head=0
+threads=20
+exe=G:\PaperSubmissions2026\Cluster35M_InformationScience\HSM_Cluster_Step2_Honeycomb_2026-11-30\ClusterHsmCs2D_copy\MazCluster\bin\Release\MazCluster.exe
+points_file=points_N1000000_seed20260217_W1777_H1011_ns3.bin
+assign_file=N1000000_C0002_seed20260217_assign.bin (int32 pass2,int32 pass3 per point, point order = node id)

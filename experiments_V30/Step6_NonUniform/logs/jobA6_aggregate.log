@@ -1,0 +1,20 @@
+wrote G:\PaperSubmissions2026\Cluster35M_InformationScience\HSM_Cluster_Step6_NonUniform_2026-11-30\results\A6_summary.csv
+gmm15k|50|hsm2mar|10|SSE 4356.6 (min 4322)|sizeCV 0.201±0.011|bal 0.398|viol5 40.1 (36-43)|size 0.593-1.397|empty 0|t 0.15
+gmm15k|50|hsmpy|10|SSE 5169 (min 4960.8)|sizeCV 0.109±0.034|bal 0.593|viol5 1.6 (1-2)|size 0.110-1.050|empty 0|t 4.28
+gmm15k|50|kpp|10|SSE 4142.6 (min 4082.3)|sizeCV 0.339±0.016|bal 0.709|viol5 44.6 (41-46)|size 0.400-1.863|empty 0|t 0.09
+gmm15k|50|lloyd|10|SSE 4161.4 (min 4119.9)|sizeCV 0.286±0.018|bal 0.602|viol5 43.9 (42-46)|size 0.353-1.663|empty 0|t 0.12
+gmm100k|50|hsm2mar|10|SSE 28035 (min 27823)|sizeCV 0.241±0.006|bal 0.470|viol5 42.8 (41-45)|size 0.528-1.494|empty 0|t 1.03
+gmm100k|50|hsmpy|3|SSE 34976 (min 33845)|sizeCV 0.136±0.023|bal 0.754|viol5 2.0 (2-2)|size 0.088-1.050|empty 0|t 35.80
+gmm100k|50|kpp|10|SSE 27441 (min 27279)|sizeCV 0.336±0.009|bal 0.714|viol5 46.3 (44-49)|size 0.332-1.837|empty 0|t 0.71
+gmm100k|50|lloyd|10|SSE 27637 (min 27364)|sizeCV 0.295±0.020|bal 0.607|viol5 45.4 (43-47)|size 0.385-1.754|empty 0|t 0.67
+gmm1M|50|hsm2mar|10|SSE 2.7658e+05 (min 2.7576e+05)|sizeCV 0.283±0.006|bal 0.604|viol5 45.1 (42-47)|size 0.387-1.586|empty 0|t 12.11
+gmm1M|50|kpp|10|SSE 2.7611e+05 (min 2.747e+05)|sizeCV 0.319±0.023|bal 0.679|viol5 45.8 (43-48)|size 0.322-1.839|empty 0|t 8.41
+gmm1M|50|lloyd|10|SSE 2.7735e+05 (min 2.7576e+05)|sizeCV 0.289±0.015|bal 0.602|viol5 44.8 (41-49)|size 0.437-1.680|empty 0|t 8.70
+calif|20|hsm2mar|10|SSE 2556 (min 2521.3)|sizeCV 0.623±0.002|bal 1.431|viol5 19.6 (19-20)|size 0.144-2.504|empty 0|t 0.12
+calif|20|hsmpy|10|SSE 8863.5 (min 5968)|sizeCV 0.064±0.045|bal 0.154|viol5 0.4 (0-1)|size 0.143-1.050|empty 0|t 4.13
+calif|20|kpp|10|SSE 2116.4 (min 1981.6)|sizeCV 1.034±0.150|bal 3.178|viol5 19.0 (18-20)|size 0.057-6.570|empty 0|t 0.03
+calif|20|lloyd|10|SSE 2581.8 (min 2210.3)|sizeCV 0.752±0.058|bal 1.972|viol5 18.6 (18-19)|size 0.129-4.012|empty 0|t 0.03
+calif|100|hsm2mar|10|SSE 609.7 (min 608.7)|sizeCV 0.390±0.003|bal 1.328|viol5 86.8 (85-88)|size 0.141-2.359|empty 0|t 0.31
+calif|100|hsmpy|10|SSE 2673.6 (min 1522.6)|sizeCV 0.165±0.018|bal 0.906|viol5 4.3 (4-5)|size 0.034-1.051|empty 0|t 6.96
+calif|100|kpp|10|SSE 290.01 (min 282.1)|sizeCV 0.998±0.053|bal 3.326|viol5 98.2 (97-100)|size 0.015-5.121|empty 0|t 0.10
+calif|100|lloyd|10|SSE 522.86 (min 450.32)|sizeCV 0.617±0.045|bal 2.763|viol5 91.6 (87-94)|size 0.024-5.717|empty 0|t 0.10

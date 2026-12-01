@@ -1,0 +1,2 @@
+jobS8_local.ps1 powershell PID 13380 started 2026-12-01T09:37:46
+v2 runner jobS8_local_v2.ps1 PID 30264 started 2026-12-01T10:26:22; old runner 13380 stopped, its child cmd 30472 kept

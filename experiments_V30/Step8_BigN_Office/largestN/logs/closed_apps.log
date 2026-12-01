@@ -1,0 +1,19 @@
+[2026-12-01 12:02:04] free RAM before: 54311 MB
+[2026-12-01 12:02:04] closing Explorer window: This PC
+[2026-12-01 12:02:04] closed msedge PID 31204 (149 MB)
+[2026-12-01 12:02:04] closed msedge PID 31780 (21 MB)
+[2026-12-01 12:02:04] closed msedge PID 32864 (46 MB)
+[2026-12-01 12:02:04] closed msedge PID 33732 (13 MB)
+[2026-12-01 12:02:04] closed msedge PID 34668 (55 MB)
+[2026-12-01 12:02:04] closed FileCoAuth PID 2888 (34 MB)
+[2026-12-01 12:02:04] closed OneDrive.Sync.Service PID 26796 (23 MB)
+[2026-12-01 12:02:04] could not close Taskmgr PID 14248: Cannot stop process "Taskmgr (14248)" because of the following error: Access is denied
+[2026-12-01 12:02:04] closed SystemSettings PID 20468 (3 MB)
+[2026-12-01 12:02:04] closed WidgetBoard PID 12768 (33 MB)
+[2026-12-01 12:02:04] closed WidgetService PID 5288 (29 MB)
+[2026-12-01 12:02:04] closed MicrosoftStartFeedProvider PID 15184 (44 MB)
+[2026-12-01 12:02:04] could not close LEDKeeper2 PID 5304: Cannot stop process "LEDKeeper2 (5304)" because of the following error: Access is denied
+[2026-12-01 12:02:04] could not close MSI_LAN_Manager_Tool PID 20572: Cannot stop process "MSI_LAN_Manager_Tool (20572)" because of the following error: Access is denied
+[2026-12-01 12:02:04] could not close MSI.True Color PID 19824: Cannot stop process "MSI.True Color (19824)" because of the following error: Access is denied
+[2026-12-01 12:02:04] closed SDXHelper PID 11112 (32 MB)
+[2026-12-01 12:02:11] free RAM after: 54601 MB (gain 290 MB)

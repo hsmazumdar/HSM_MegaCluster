@@ -1,0 +1,8 @@
+code=2 Mar 2026 Cluster.cs (unchanged) via HeadlessPoints2Mar.cs
+points_file=G:\PaperSubmissions2026\Cluster35M_InformationScience\HSM_Cluster_Step6_NonUniform_2026-11-30\data\gmm100k_xy.bin
+N=100000
+C=50
+seed=4
+init_mode=deterministic
+t_clustering_s=0.997
+threads=20

@@ -1,0 +1,12 @@
+mode=points
+N=1000000
+C=1000
+seed=7
+canvas_w=1000
+canvas_h=1000
+node_size=5
+t_generate_s=0.000
+t_pass2_s=120.202
+t_pass3_s=12.691
+t_clustering_s=132.893
+threads=20

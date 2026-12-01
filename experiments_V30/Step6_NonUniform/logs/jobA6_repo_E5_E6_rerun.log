@@ -1,0 +1,8 @@
+  HSM-Full             rt=  5.46 nSSE=  0.3221 bal= 0.367
+  HSM-NoCapacity       rt=  4.37 nSSE=  0.2906 bal= 1.120
+  HSM-RandomSeeding    rt=  4.34 nSSE=  0.5010 bal= 0.687
+  HSM-NoRefinement     rt=  0.90 nSSE=  0.4966 bal= 0.997
+E6 California Housing N=20640 d=8 C=20
+  HSM-Python     rt=   6.96 nSSE=  4.1237 bal= 0.050
+  kmeans++       rt=   0.75 nSSE=  1.4709 bal= 1.394
+  minibatch      rt=   0.05 nSSE=  2.8763 bal= 1.195

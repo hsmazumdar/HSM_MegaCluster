@@ -1,0 +1,12 @@
+mode=gen
+N=10000
+C=8
+seed=20261201
+canvas_w=1000
+canvas_h=1000
+node_size=5
+t_generate_s=0.003
+t_pass2_s=0.058
+t_pass3_s=0.012
+t_clustering_s=0.069
+threads=20

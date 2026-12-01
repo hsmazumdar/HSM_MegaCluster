@@ -1,0 +1,8 @@
+points_file=G:\PaperSubmissions2026\Cluster35M_InformationScience\HSM_Cluster_Step2_Honeycomb_2026-11-30\runs\points_N1000000_seed20260217_W1777_H1011_ns3.bin
+N=1000000
+C=200
+seed=6
+t_pass2_s=25.281
+t_pass3_s=5.797
+t_clustering_s=31.078
+threads=20

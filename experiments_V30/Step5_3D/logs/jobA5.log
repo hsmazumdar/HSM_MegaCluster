@@ -1,0 +1,25 @@
+[23:52:31] START C100_hsm
+[23:55:03] END C100_hsm rc=0
+[23:55:03] START C100_kpp
+[23:59:28] END C100_kpp rc=0
+[23:59:28] START C100_lloyd
+[00:03:42] END C100_lloyd rc=0
+[00:03:42] START plot_C100_hsm
+[00:03:46] END plot_C100_hsm rc=0
+[00:03:46] START plot_C100_kpp
+[00:03:50] END plot_C100_kpp rc=0
+[00:03:50] START plot_C100_lloyd
+[00:03:54] END plot_C100_lloyd rc=0
+[00:03:54] START C1000_hsm
+[00:26:26] END C1000_hsm rc=0
+[00:26:26] START C1000_kpp
+[01:31:10] END C1000_kpp rc=0
+[01:31:10] START C1000_lloyd
+[02:23:37] END C1000_lloyd rc=0
+[02:23:37] START plot_C1000_hsm
+[02:23:41] END plot_C1000_hsm rc=0
+[02:23:41] START plot_C1000_kpp
+[02:23:46] END plot_C1000_kpp rc=0
+[02:23:46] START plot_C1000_lloyd
+[02:23:50] END plot_C1000_lloyd rc=0
+[02:23:50] ALLDONE
