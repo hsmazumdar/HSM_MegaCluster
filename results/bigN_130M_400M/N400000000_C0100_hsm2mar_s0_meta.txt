@@ -1,0 +1,8 @@
+code=2 Mar 2026 Cluster.cs (unchanged) via HeadlessPoints2Mar.cs CHUNKED-LOADER copy (1 Dec 2026)
+points_file=C:\Users\hsmaz\HSMClusterStep8_work\largestN\data\uniform_N400000000_seed20261201_xy.bin
+N=400000000
+C=100
+seed=0
+init_mode=deterministic
+t_clustering_s=6678.980
+threads=32
