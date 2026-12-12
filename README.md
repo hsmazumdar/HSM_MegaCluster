@@ -1,10 +1,10 @@
 # HSM-Cluster / MazCluster
 
-**Paper:** *HSM-Cluster: A Sparse Capacitated K-Nearest Graph Framework for Near-Linear Time Large-Scale Spatial Clustering*  
+**Paper:** *HSM-Cluster: Equal-Size Farthest-Point Seeding with Nearest-Head Refinement for Size-Even Partitioning of Very Large Spatial Point Sets*  
 **Author:** Himanshu S. Mazumdar  
 **Repo:** https://github.com/hsmazumdar/HSM_MegaCluster
 
-> **Update, December 2026 (V30).** The current manuscript describes the C# code as
+> **Update, December 2026 (V30).** The current manuscript presents HSM-Cluster as a fast, memory-light computational procedure for dividing very large spatial point sets into compact regions of near-equal size. It describes the C# code as
 > implemented (equal-size farthest-point seeding, then nearest-head refinement with no
 > size check) and is supported by the experiments in
 > [`experiments_V30/`](experiments_V30/README.md) (scaling to 4 × 10^8 points, baselines
